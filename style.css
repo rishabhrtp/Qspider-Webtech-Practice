@@ -1,0 +1,10 @@
+@import "./utilities.css";
+h3{
+    background-color: greenyellow;
+}
+p{
+    background-color: lawngreen;
+}
+div{
+    background-color: tomato;
+}

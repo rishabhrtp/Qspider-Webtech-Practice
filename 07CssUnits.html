@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        /* FIXED */
+        .box1 {
+            height: 200px;
+            width: 200px;
+            background-color: yellow;
+            font-size: 50px;
+        }
+        /* DEPEND UPON VIEWPORT HEIGHT AND WIDTH */
+        .box2 {
+            height: 50vh;
+            width: 50vw;
+            background-color: aqua;
+        }
+        .parent {
+            height: 500px;
+            width: 1200px;
+            background-color: black;
+        }
+        /* depend upon parent element's property */
+        .child {
+            height: 50%;
+            width: 50%;
+            background-color: chartreuse;
+        }
+        /* DEPEND UPON CURRENT ELEMENT'S FONT SIZE BY DEFAULT :- 1EM = C16 PX */
+        .box3 {
+            height: 3.5em;
+            width: 3.5em;
+            background-color: darkgoldenrod;
+            font-size: 30px;
+        }
+        /* DEPENDS UPON ROOT ELEMENT'S FONT SIZE
+        BY DEFAULT :- 1EM = 16 PX */
+        
+        :root {
+            font-size: 26px;
+        }
+
+
+        .box4 {
+            height: 1em;
+            width: 1em;
+            background-color: darksalmon;
+        }
+    </style>
+</head>
+<body>
+    <h1>Learn CSS Units</h1>
+
+    <div class="box1"> BOX1</div>
+
+    <div class="box2"> BOX2</div>
+
+
+    <section class="parent">
+        <article class="child">Child</article>
+    </section>
+    <div class="box3">BOX3</div>
+    <div class="box4">BOX4</div>
+</body>
+</html>

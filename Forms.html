@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <fieldset>
+        <legend>Fill this form</legend>
+    <form style="background-color: rgb(202, 199, 102);">
+        <table>
+            <tr>
+                <td><label for="Username">Username</label></td>
+                <td> : <input type="text" id="Username" placeholder="Enter your name" name="Username"></td>
+            </tr>
+            <tr>
+                <td><label for="email">Email</label></td>
+                <td> : <input type="email" id="email" placeholder="Enter your email" name="email"></td>
+            </tr>
+            <tr>
+                <td><label for="password">Password</label></td>
+                <td> : <input type="password" id="password" placeholder="Enter your password" name="password"></td>
+            </tr>
+            <tr>
+                <td><label for="gender">Gender</label></td>
+                <td> : <lebel for="male">mail</lebel>
+                    <input type="radio" id="male" name="gender" value="mail">
+                    <lebel for="female">femail</lebel>
+                    <input type="radio" id="female" name="gender" value="femail"></td>
+            </tr>
+            <tr>
+                <td><label for="country">country</label></td>
+                <td> : <select name="country" id="country">
+                    <option value="" disabled selected>selecet country</option>
+                    <option value="IND">IND</option>
+                    <option value="USA">USA</option>
+                    <option value="UAE">UAE</option>
+                    <option value="PAK">PAK</option>
+                    <option value="UK">UK</option>
+                    <option value="United State">United State</option>
+                    <option value="ind">IND</option>
+                </select></td>
+            </tr>
+            <tr>
+                <td><label for="course">Course Name</label></td>
+                <td> : <input type="text" list="courselist" name="course" id="course" placeholder="Enter Course">
+                    <datalist id="courselist">
+                        <option value="Mern Stack">Mern Stack </option>
+                        <option value="Java Fullstack">Java Fullstack</option>
+                        <option value="Python Fullstack">Python Fullstack</option>
+                    </datalist></td>
+            </tr>
+            <tr>
+                <td><label for="hobbies">Hobbies</label></td>
+                <td> : <label for="coding">Coding</label>
+                    <input type="checkbox" name="hobbies" id="coding" value="coding">
+                    <label for="gaming">gaming</label>
+                    <input type="checkbox" name="gaming" id="gaming" value="gaming"></td>
+            </tr>
+            <tr>
+                <td><label for="phone">Phone No</label></td>
+                <td> : <input type="tel" name="Phone" id="phone" maxlength="10" minlength="10"></td>
+            </tr>
+            <tr>
+                <td><label for="dob">DOB :</label></td>
+                <td>: <input type="date" name="dob" id="dob"></td>
+            </tr>
+            <tr>
+                <td><label for="meeting">Meeting Time</label></td>
+                <td> : <input type="time" name="meeting" id="meeting"></td>
+            </tr>
+            <tr>
+                <td><label for="week">Joining week</label></td>
+                <td> : <input type="week" name="week" id="week"></td>
+            </tr>
+            
+            <tr>
+                <td><label for="resume">Resume</label></td>
+                <td> : <input type="file" name="resume" id="resume" multiple></td>
+            </tr>
+            
+            
+            <tr>
+                <td><label for="address">Address</label></td>
+                <td> : <textarea name="address" id="address" rows="5" cols="7" style="resize: none;"></textarea></td>
+            </tr>
+            
+        
+        </table>
+
+
+        <br>
+        
+        <button type="submit">Submit Tag</button>
+ 
+        <input type="submit" value="Login">
+        <input type="reset">
+        
+    </form>
+    </fieldset>
+</body>
+</html>

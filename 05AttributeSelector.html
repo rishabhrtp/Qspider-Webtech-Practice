@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div[name]{
+            background-color: aquamarine;
+        }
+        div[name |= "box3"]{
+            background-color:green
+        }
+        div[name~= "area"]{
+            background-color: blue;
+        }
+        div[name ^= "con"]{
+            background-color: darkcyan;
+        }
+        div[name $="per"]{
+            background-color: darkred;
+        }
+    </style>
+</head>
+<body>
+    <h1>Learn Attributes Selector</h1>
+    <div name="box1">Div1</div>
+    <div name="box2">Div2</div>
+    <div name="box3">Div3</div>
+    <div name="text area">Text area</div>
+    <div name="container"> Container</div>
+    <div name="wrapper">Wrapper</div>
+    <div></div>
+    <div></div>
+</body>
+</html>

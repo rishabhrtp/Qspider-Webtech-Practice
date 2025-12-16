@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form>
+        <table border="1" cellpadding="10">
+            <thead>
+                <tr>
+                    <td><label for="Username">Username</label></td>
+                    <td> : <input type="text" id="Username" placeholder="Enter your name" name="Username"></td>
+                </tr>
+                <tr>
+                    <td><label for="email">Email</label></td>
+                    <td> : <input type="email" id="email" placeholder="Enter your email" name="email"></td>
+                </tr>
+                <tr>
+
+                    <td><label for="password">Password</label></td>
+                    <td> : <input type="password" id="password" placeholder="Enter your password" name="password"></td>
+                </tr>
+                <tr>
+                    <td><label for="gender">gender : </label></td>
+                    <td>
+                        <lebel for="male">mail</lebel>
+                        <input type="radio" id="male" name="gender" value="mail">
+                        <lebel for="female">female</lebel>
+                        <input type="radio" id="female" name="gender" value="female">
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="country">country :</label></td>
+                    <td><select name="country" id="country">
+                            <option value="" disabled selected>selecet country</option>
+                            <option value="IND">IND</option>
+                            <option value="USA">USA</option>
+                            <option value="UAE">UAE</option>
+                            <option value="PAK">PAK</option>
+                            <option value="UK">UK</option>
+                            <option value="United State">United State</option>
+                            <option value="ind">IND</option>
+                        </select></td>
+                </tr>
+                <tr>
+                    <td><label for="course">Course Name</label></td>
+                    <td> : <input type="text" list="courselist" name="course" id="course" placeholder="Enter Course">
+                        <datalist id="courselist">
+                            <option value="Mern Stack">Mern Stack </option>
+                            <option value="Java Fullstack">Java Fullstack</option>
+                            <option value="Python Fullstack">Python Fullstack</option>
+                        </datalist>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2" align="center"><button type="submit">Submit Tag</button></td>
+                </tr>
+
+
+            </thead>
+
+        </table>
+    </form>
+</body>
+
+</html>
